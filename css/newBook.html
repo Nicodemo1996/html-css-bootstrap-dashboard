@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add new book</title>
+  <!---Bootstrap-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!---/Bootstrap-->
+
+  <!---Css-->
+  <link rel="stylesheet" href="./css/style.css">
+  <!---/Css-->
+
+  <!---Font awesome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+  <!---/Font awesome-->
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"><img class="ms" src="./img/duck.png" alt="logo"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span><i class="fa-solid fa-bars" style="color: #ffffff;"></i></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link activem link-light" aria-current="page" href="./index.html">Catalogo Libri</a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link link-secondary" href="#">Anagrafica Utenti</a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link link-secondary" href="#">Storico Prestiti</a>
+            </li>
+            <li class="nav-item ">
+              <a class="nav-link link-secondary">Help</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-outline-secondary" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="d-flex mt-4">
+        <h3>Nuovo Libro</h3>
+      </div>
+      <form class="row g-3 mt-4">
+        <div class="col-md-6">
+          <label for="inputNomeAutore" class="form-label"><span class="text-body-emphasis">Nome Autore</span></label>
+          <input type="text" class="form-control" placeholder="Inserisci il nome dell'autore" id="inputNomeAutore">
+        </div>
+        <div class="col-md-6">
+          <label for="CognomeAutore" class="form-label"><span class="text-body-emphasis">Cognome Autore</span></label>
+          <input type="text" class="form-control" placeholder="Inserisci il cognome dell'autore"
+            id="inputCognomeAutore">
+        </div>
+        <div class="col-12">
+          <label for="inputTitolo" class="form-label"><span class="text-body-emphasis">Titolo</span></label>
+          <input type="text" class="form-control" id="inputTitolo" placeholder="Inserisci il titolo del libro">
+          <div class="form-text" id="basic-addon4">Titolo versione Italiana.</div>
+        </div>
+        <div class="col-md-4">
+          <label for="inputGenere" class="form-label"><span class="text-body-emphasis">Genere</span></label>
+          <select id="inputGenere" class="form-select">
+            <option class="text-body-emphasiss" selected>Scegli il genere</option>
+            <option>...</option>
+          </select>
+        </div>
+        <div class="col-md-4">
+          <label for="inputAnno" class="form-label"> <span class="text-body-emphasis">Anno di
+              Pubblicazione</span></label>
+          <input type="text" class="form-control" placeholder="Inserisci l'anno" id="inputAnno">
+        </div>
+        <div class="col-md-4">
+          <label for="inputISBN#" class="form-label"><span class="text-body-emphasis">ISBN#</span></label>
+          <input type="text" class="form-control" placeholder="Inserisci l'anno" id="inputISBN#">
+        </div>
+        <hr class="mt-5">
+        <div class="col-12">
+          <span class="text-body-emphasis">Note</span>
+          <div class="form-floating mt-2">
+
+            <textarea class="form-control" placeholder="Leave a comment here" id="floatingTextarea2"
+              style="height: 100px"></textarea>
+            <label for="floatingTextarea2 "> <span class="text-secondary">Inserisci eventuali note sul libro
+              </span></label>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="form-check">
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" role="switch" id="flexSwitchCheckDefault">
+              <label class="form-check-label" for="flexSwitchCheckDefault">disponibile anche in digitale</label>
+            </div>
+          </div>
+        </div>
+        <div class="col-12">
+          <button type="submit" class="btn btn-primary">Aggiuingi un libro</button>
+        </div>
+      </form>
+    </div>
+
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
